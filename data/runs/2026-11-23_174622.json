@@ -1,0 +1,257 @@
+{
+ "run": "2026-11-23_174622",
+ "search_rows": 66,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "decimals",
+  "deployer",
+  "dev",
+  "freezeAuthority",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "H1FQLdavfjZxkUDmq2FKuDTCnbphGGXSMBn8jfusxLSH",
+   "symbol": "怪诞虫",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "AwrHE12J8KsA1GzL29SWZErHwPNcYjyVK5CR2zhgzGXU",
+   "symbol": "AS-1",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DxTwZgh22SbGc2rYjk5B5t4xDcfLvwViroQJKtVjXBgV",
+   "symbol": "灵石",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2xRSMhnSWBDHfzNPLKv8i5MSfA27Ue7ULbp5xjmHLbos",
+   "symbol": "怪诞虫",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "SOL",
+   "mint": "So11111111111111111111111111111111111111112",
+   "createdAt": 1795330511700,
+   "candles": 362,
+   "result": "Anstieg nur 3 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "USDT",
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "createdAt": 1795330512478,
+   "candles": 361,
+   "result": "Anstieg nur 0 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "BONK",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "createdAt": 1795330513408,
+   "candles": 332,
+   "result": "Anstieg nur 4 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "TRUMP",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "createdAt": 1795330512307,
+   "candles": 354,
+   "result": "Anstieg nur 3 %, Absturz nur 3 %"
+  },
+  {
+   "symbol": "PENGU",
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "createdAt": 1795330512272,
+   "candles": 229,
+   "result": "Anstieg nur 4 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "PUMP",
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "createdAt": 1795330512316,
+   "candles": 343,
+   "result": "Anstieg nur 8 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "TTWO",
+   "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+   "createdAt": 1795330512845,
+   "candles": 345,
+   "result": "Anstieg nur 0 %, Absturz nur 1 %, Absturz dauerte 340 min"
+  },
+  {
+   "symbol": "SPCX",
+   "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "createdAt": 1795330512612,
+   "candles": 116,
+   "result": "Anstieg nur 0 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "ZEC",
+   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "createdAt": 1795330512764,
+   "candles": 278,
+   "result": "Anstieg nur 2 %, Absturz nur 3 %"
+  },
+  {
+   "symbol": "SPYX",
+   "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+   "createdAt": 1795330513420,
+   "candles": 213,
+   "result": "Anstieg nur 1 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "HYPE",
+   "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+   "createdAt": 1795330512477,
+   "candles": 353,
+   "result": "Anstieg nur 5 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "CBBTC",
+   "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+   "createdAt": 1795330514865,
+   "candles": 359,
+   "result": "Anstieg nur 4 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "SPCXX",
+   "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+   "createdAt": 1795330512604,
+   "candles": 282,
+   "result": "Anstieg nur 1 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "USELESS",
+   "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+   "createdAt": 1795330512397,
+   "candles": 233,
+   "result": "Anstieg nur 4 %, Absturz nur 3 %"
+  },
+  {
+   "symbol": "PEPE",
+   "mint": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+   "createdAt": 1795330512773,
+   "candles": 360,
+   "result": "Anstieg nur 4 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "NEAR",
+   "mint": "3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG",
+   "createdAt": 1795330512309,
+   "candles": 218,
+   "result": "Anstieg nur 5 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "ANT",
+   "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+   "createdAt": 1795330512266,
+   "candles": 352,
+   "result": "Anstieg nur 2 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "GIFTER",
+   "mint": "3K6EUFoAE8zngTFMfPavqcMFhDqYTRemoaXYAjNPpump",
+   "createdAt": 1795337350688,
+   "candles": 362,
+   "result": "Absturz nur 79 %"
+  },
+  {
+   "symbol": "LIT",
+   "mint": "EicWvteVi2fWepEzS3FYWsnuPoP6caZfjnKqNvydLjCH",
+   "createdAt": 1795330512611,
+   "candles": 358,
+   "result": "Anstieg nur 3 %, Absturz nur 3 %"
+  },
+  {
+   "symbol": "SUI",
+   "mint": "suifhC9gU1VbJAPYPTBkHJyyyStKGLLYPVDTmPoqbvA",
+   "createdAt": 1795330512770,
+   "candles": 355,
+   "result": "Anstieg nur 4 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "DCTY",
+   "mint": "dPaonvpjdc2a1Sio5zxtoZehmP5w9YBiV5E41tEwsc2",
+   "createdAt": 1795444215264,
+   "candles": 51,
+   "result": "Absturz nur 87 %"
+  },
+  {
+   "symbol": "TRENCH",
+   "mint": "E2hYmgX5hst6V1KmGBtz46gQ33UtUarmiEMc6QRCpump",
+   "createdAt": 1795439176124,
+   "candles": 209,
+   "result": "Anstieg nur 30 %, Absturz nur 80 %"
+  },
+  {
+   "symbol": "MCAT",
+   "mint": "BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi",
+   "createdAt": 1795368241067,
+   "candles": 362,
+   "result": "Absturz nur 48 %"
+  },
+  {
+   "symbol": "DCTY",
+   "mint": "GBtT1ro5cJ9rZXy5NFffpYBFm2LUpRRhfJoye6G22oqn",
+   "createdAt": 1795444656550,
+   "candles": 63,
+   "result": "Absturz nur 73 %"
+  },
+  {
+   "symbol": "TREMP",
+   "mint": "GKtHGnqRAZdNu9LieXus9MF141vFMv1CXPfCMUDRBJnZ",
+   "createdAt": 1795442770730,
+   "candles": 26,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 26
+}
