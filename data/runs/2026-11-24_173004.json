@@ -1,0 +1,368 @@
+{
+ "run": "2026-11-24_173004",
+ "search_rows": 52,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "decimals",
+  "deployer",
+  "dev",
+  "freezeAuthority",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "DyeieZTQZpK3QKLSgZZBqFQhVtQAXQafrD9KRHmmTADg",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "8hivdBX4XwvmLBH5grzD7VZWGvKLdYKbBRF71h5xnuUb",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "H5vyD95S9h34YYXvCt8XriHL2oBxDPowUhVEmpp4wuAa",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2p5nDDfMr3F5z7Pmwfhn4BP7GWLLVJgNy4HxjUJv28Qr",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "GAgsEqkg7bveA6s1QgxR351SpH4BtgyngxxbQVuCPF2u",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "E4rHRX8AHZEnphV7TMahMEEdXvLdiDSCXfzXaK826J8C",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "BHrq1vk824g1GQM9HijXUQkxuAtQa33SALL63h3afUPv",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "3z2m9YBsRhNYprJY4x6KdbKympMFeCkDuxn7GNiiHE8i",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "26KrRe8FRNuQMKSiTyzSrWCZpqEAAHUC7haMkMF475zQ",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2dmtCNXK1Zdaci2P6zAGgg83DD47UycqFDcvDDGx2eNP",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "AtBYYTXct7PNEwxiVyWXhpduWRCctdQdrZ6RmvtyUjh9",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "54pWk7VbQLihgCR2WhtKxCpfriwXMSZVz7ztyVmMo3Hm",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "J8ocrBibDmUZKvJ2c96VnAvt9HSVJPfwMd7q4EGcET1d",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "FMfQ99QSXt5gFWK39sXNWGSfmjUDkmWde5PWGJKZVXpq",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "Bg2FqEgKZS2hCMxwqHuPkBVtPuNjMzmgn4zEVvmbdwd9",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4332NCTb7FpkFhWuoCWET1XaBVbhRTN6Xud4L1RpM51C",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "21nWfCpNxoptcTgsaVPaPRkt9WKj5Kdo7J7Q84ACuGQb",
+   "symbol": "英伟达和黄仁勋",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "8PMLAwBCioPKpeWa8gcipgBvSrjm4YzFLjdWNcnN6zSu",
+   "symbol": "勋妃回达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "D4RQKK1qhgZs7UrQ1tSUno4ocuGDPt4ZwbzMkC5Z4hLW",
+   "symbol": "达英伟",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DjXZtJDVAR4S8PQPSk9sPWageWTdUYt8g5oy4BQ7cDqX",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DE7Tsi8ixDZLEnQp3dyXDwrV5k1K7Wgvh7yRZnaXjPwr",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "8UEWLJWUSEwnsL7fnHuP91bErSs3TvDahCSb5Lpeiwjt",
+   "symbol": "Green cat",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2PuczgSnsuWWG9bADWNGmQ6ziRe6Q4aYG5GHDMvNiryw",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4m2Lc8gzdaEKCnjDLop7aXSc4XSdCUHkUd9XUinkt46y",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4qDkLNhoupBeREMDvkwCahXMFxoddA3fJrBP4haMYLhH",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "AT777hV8SU9Jt52X3JmRzDLJEsCtJKfM3fSdVEn16cxg",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "SOL",
+   "mint": "So11111111111111111111111111111111111111112",
+   "createdAt": 1795345362864,
+   "candles": 362,
+   "result": "Anstieg nur 1 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "PUMP",
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "createdAt": 1795441450195,
+   "candles": 349,
+   "result": "Anstieg nur 10 %, Absturz nur 9 %, Absturz dauerte 315 min"
+  },
+  {
+   "symbol": "ZEC",
+   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "createdAt": 1795364717424,
+   "candles": 231,
+   "result": "Anstieg nur 1 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "CBBTC",
+   "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+   "createdAt": 1795449865680,
+   "candles": 360,
+   "result": "Anstieg nur 0 %, Absturz nur 3 %, Absturz dauerte 210 min"
+  },
+  {
+   "symbol": "ANT",
+   "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+   "createdAt": 1795362139273,
+   "candles": 362,
+   "result": "Anstieg nur 1 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "GIFTER",
+   "mint": "3K6EUFoAE8zngTFMfPavqcMFhDqYTRemoaXYAjNPpump",
+   "createdAt": 1795337350688,
+   "candles": 362,
+   "result": "Absturz nur 79 %"
+  },
+  {
+   "symbol": "JIMMY",
+   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "createdAt": 1795468004123,
+   "candles": 361,
+   "result": "Absturz nur 70 %"
+  },
+  {
+   "symbol": "GROKIA",
+   "mint": "839tbShiwKqupNzfmsYuKapR1HnHjZb2wriT1xUspump",
+   "createdAt": 1795529928783,
+   "candles": 93,
+   "result": "Absturz nur 37 %"
+  },
+  {
+   "symbol": "CCAT",
+   "mint": "6aiyJ9uwGYRE3tM6rk7oeqLwpdDcdtVgU7aW2mFFpump",
+   "createdAt": 1795393653678,
+   "candles": 362,
+   "result": "Absturz nur 64 %, Absturz dauerte 251 min"
+  },
+  {
+   "symbol": "JENSEN",
+   "mint": "EveiVm8bSq2eMAvYXvPTxJv123GgguNzhcBvsttUpump",
+   "createdAt": 1795481272706,
+   "candles": 42,
+   "result": "gewählt",
+   "score": 2.969
+  },
+  {
+   "symbol": "UGOS",
+   "mint": "CvMjz9UJwZ57aHKNeqy7eXB8dxe4Wq1pWctPkhxBpump",
+   "createdAt": 1795496890694,
+   "candles": 55,
+   "result": "Anstieg nur 1 %, Absturz nur 2 %, Absturz dauerte 235 min"
+  },
+  {
+   "symbol": "PEPE",
+   "mint": "26P9wkcmvvkDQT9zkQ5v9KxNpornnZcF2muwjuf3pump",
+   "createdAt": 1795465804278,
+   "candles": 362,
+   "result": "Absturz nur 89 %, Absturz dauerte 284 min"
+  },
+  {
+   "symbol": "ANSEM",
+   "mint": "Cr4jJvk1TU4aVohce81M6XcDJW8jhWokf4t1na2LaN8t",
+   "createdAt": 1795527147822,
+   "candles": 35,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "DUVAL",
+   "mint": "7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
+   "createdAt": 1795515071833,
+   "candles": 361,
+   "result": "Absturz nur 84 %"
+  },
+  {
+   "symbol": "MEMEPLOYED",
+   "mint": "E1HmPMUDakmF7earvZtTehTLA5vLiG6bKgtdajfJtQMh",
+   "createdAt": 1795522111563,
+   "candles": 53,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "ECONOMIST",
+   "mint": "C7DwHB3cqVUT4chreDjAgnmnvqM1uSm5rzdTo5yEbBLp",
+   "createdAt": 1795522399484,
+   "candles": 45,
+   "result": "Absturz nur 47 %"
+  },
+  {
+   "symbol": "B",
+   "mint": "CLHkvg1HVpxV8GkZETgu4qiTVazTNDiMFSbmLtZWciyD",
+   "createdAt": 1795528449858,
+   "candles": 51,
+   "result": "Anstieg nur 131 %, Absturz nur 4 %"
+  },
+  {
+   "symbol": "DEMOCAT",
+   "mint": "2SguzADrh2qV4QyRwiN4mWaoir5bq4XDo1ChBFkXfhdX",
+   "createdAt": 1795529937161,
+   "candles": 50,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "UNEMPLOYED",
+   "mint": "Hzoz1ax8GMTb272ixg8AcmbyYeiQNAE6EJ93jjKVrLfQ",
+   "createdAt": 1795523196447,
+   "candles": 12,
+   "result": "Absturz nur 19 %"
+  },
+  {
+   "symbol": "CEO",
+   "mint": "7c8z6ZZ8y9FmMnbKgXVGk5f3k5yGMrNPHptfjXd5p7om",
+   "createdAt": 1795505303088,
+   "candles": 71,
+   "result": "Absturz nur 5 %"
+  },
+  {
+   "symbol": "DEMOCAT",
+   "mint": "39nAH3UcA4qfwfNgbRTRX4Vrq5UkzFUg45J8QD5EdR4S",
+   "createdAt": 1795525138966,
+   "candles": 69,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "COTF",
+   "mint": "4a7pGcfSZXVAyA5e9rWthTsg8muhQPW5ziBb4wUWjkyd",
+   "createdAt": 1795520751756,
+   "candles": 44,
+   "result": "Absturz nur 15 %"
+  },
+  {
+   "symbol": "ANSEM",
+   "mint": "D9JT47iEQotN1TUvXdGbpZbShEUuyGVUTtiNVcUkajwV",
+   "createdAt": 1795521198363,
+   "candles": 27,
+   "result": "Anstieg nur 144 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "UGOS",
+   "mint": "5KbWxJS5QDfGZtsbaipzYYKs5mbSrV7WYgom6Ki1ZSYC",
+   "createdAt": 1795524440808,
+   "candles": 37,
+   "result": "Anstieg nur 100 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "MIHAO",
+   "mint": "kC3Q6qfmff3pQJfw67vCoNdkQKEAV9yzGXhx4aGSNin",
+   "createdAt": 1795526843785,
+   "candles": 53,
+   "result": "Absturz nur 60 %"
+  }
+ ],
+ "status": "case",
+ "api_requests": 35
+}
