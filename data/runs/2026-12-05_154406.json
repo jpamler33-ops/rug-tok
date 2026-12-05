@@ -1,0 +1,288 @@
+{
+ "run": "2026-12-05_154406",
+ "search_rows": 94,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "decimals",
+  "deployer",
+  "dev",
+  "freezeAuthority",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+   "symbol": "P=NIS",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "8pAFpEhGccBGjvARerB1Dc9J7ceaaF7y14cZKsw9otTD",
+   "symbol": "P=NIS",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "3qLgfmhk3LmHZMVRETdNa49ScdotHbCVoNCVH1G3C7yH",
+   "symbol": "P=NIS",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "Hy5UntzF9ysHCNtRJAJWMMgdTyuhWvEJruptNhfzo36j",
+   "symbol": "P=NIS",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "FsDAEFpNXr3hHBvh4TBfEwSEzPKmKKfJ7YkjiqAirddF",
+   "symbol": "P=NIS",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "HpdtmrvYeoNLiDBAXGjzdRPYewVBzSZVp3KWwcn8cJoY",
+   "symbol": "SHITCOIN",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4DXKMYPnUZfEoJWjgQPgRZSWoxs72YTvBncYdWRy4Yt5",
+   "symbol": "黄仁勋",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "87t3NS3Yi1ykWHkoxVa7hNn1ALA88X7NDnS6hXXaaQe5",
+   "symbol": "🐸跳跳蛙",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "8JBuaxv9L3YVK4FB61ew9G831U1Jp6qkhot2ZD6xMGac",
+   "symbol": "Santa dog",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "7aoGcqU14DQ8YLD8N5j5B29BJnnDNQ8dQxwxRgLwkHyT",
+   "symbol": "🐸跳跳蛙",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "SOL",
+   "mint": "So11111111111111111111111111111111111111112",
+   "createdAt": 1796335256411,
+   "candles": 361,
+   "result": "Anstieg nur 2 %, Absturz nur 4 %, Absturz dauerte 254 min"
+  },
+  {
+   "symbol": "JESUS",
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "createdAt": 1796380017155,
+   "candles": 361,
+   "result": "Anstieg nur 15 %, Absturz nur 61 %, Absturz dauerte 204 min"
+  },
+  {
+   "symbol": "MARS",
+   "mint": "9bWi2AwneCb6wTwDVNFcxisGYTpci2PEmCGu26DrYRCL",
+   "createdAt": 1796343295783,
+   "candles": 358,
+   "result": "Absturz nur 86 %"
+  },
+  {
+   "symbol": "ACR",
+   "mint": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump",
+   "createdAt": 1796455016559,
+   "candles": 361,
+   "result": "Anstieg nur 4 %"
+  },
+  {
+   "symbol": "BUFFETT",
+   "mint": "3XrxSu45oTbtzo13MANBbEbu5xy1bt9ibFQQPGAkU9tS",
+   "createdAt": 1796465307725,
+   "candles": 199,
+   "result": "Absturz nur 1 %"
+  },
+  {
+   "symbol": "GCC",
+   "mint": "uNLVrwoDpH4xKDqekekgqcT8TLVwqa61rbPuXs2wwKt",
+   "createdAt": 1796472467725,
+   "candles": 20,
+   "result": "Absturz nur 65 %"
+  },
+  {
+   "symbol": "KIBO",
+   "mint": "2aeU45NgmgqJZMGimzB5b8ohxGtWYeW9WtKjmuurenLW",
+   "createdAt": 1796446856715,
+   "candles": 99,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "DATACAT",
+   "mint": "BZb2FY8cqJy7BYytEj4NyPxfohUdxom43FM8DPzxrZpb",
+   "createdAt": 1796446161950,
+   "candles": 104,
+   "result": "Absturz nur 42 %"
+  },
+  {
+   "symbol": "JESUS",
+   "mint": "EDdkXCXaDJPKAkoe6W2CdCv722ci8qjycGaXPe15iz2K",
+   "createdAt": 1796453469900,
+   "candles": 68,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "JESUS",
+   "mint": "GtqWjtfdQrKnfEYgPJsTP3f4SGxYsm1VoTsqVJdECzRi",
+   "createdAt": 1796444064789,
+   "candles": 157,
+   "result": "Absturz nur 47 %"
+  },
+  {
+   "symbol": "DATACAT",
+   "mint": "7TsocnKNW8v9SdRxKigWKKYxuuxhE8J6VQEQ3cds1D9V",
+   "createdAt": 1796454865517,
+   "candles": 49,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "KIBO",
+   "mint": "E7YFL9dSAycCZec9w93t6F3kt4Tpq2D1XXr8wJmGT75G",
+   "createdAt": 1796452764450,
+   "candles": 159,
+   "result": "verworfen: Bot-Farm: Ersteller-Wallet startete 81 Coins in 48 h",
+   "score": 2.662
+  },
+  {
+   "symbol": "988",
+   "mint": "AaxD2wxnFi96SGsHEv2thkwLFSbRd4FA37SNehchC3nq",
+   "createdAt": 1796473976594,
+   "candles": 45,
+   "result": "Absturz nur 16 %"
+  },
+  {
+   "symbol": "GCC",
+   "mint": "7b8Q2KWpibTn9qX4xXZdXamzBJJHamC4yajQYjYas1Gn",
+   "createdAt": 1796473324533,
+   "candles": 40,
+   "result": "Absturz nur 6 %"
+  },
+  {
+   "symbol": "QEPE",
+   "mint": "3EwMUVyeR8FkWU4V7RKu7deMT48vDE4HV9SJBimfQX6G",
+   "createdAt": 1796445679950,
+   "candles": 128,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FREEZE",
+   "mint": "GVYMX3R61AhX2RdYu74RSmiwZJzm9T4J5zdSWNRdNd1t",
+   "createdAt": 1796468119953,
+   "candles": 18,
+   "result": "Absturz nur 16 %"
+  },
+  {
+   "symbol": "PQC",
+   "mint": "8hnUnooVpoJQhsMXswZWbNuWEeda7GqFp7iUQD93XuPy",
+   "createdAt": 1796469299412,
+   "candles": 11,
+   "result": "Anstieg nur 72 %, Absturz nur 37 %"
+  },
+  {
+   "symbol": "JORDGLOB",
+   "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+   "createdAt": 1796346327178,
+   "candles": 362,
+   "result": "Absturz nur 81 %, Absturz dauerte 204 min"
+  },
+  {
+   "symbol": "CALLOUT",
+   "mint": "39tcxtC9nngS5QMtEZJGmxivXTW9R88BpgxLhvTcTKGu",
+   "createdAt": 1796443291219,
+   "candles": 63,
+   "result": "Absturz nur 65 %"
+  },
+  {
+   "symbol": "QCOIN",
+   "mint": "3dLu9dJRzc5Q2uBorPMJ4n6sLxknDa7kNaehLSoEtKuZ",
+   "createdAt": 1796442159580,
+   "candles": 18,
+   "result": "Absturz nur 60 %"
+  },
+  {
+   "symbol": "CRIME",
+   "mint": "GqdxdAjzgVQMCQTF3QKeL6k4zcsag5rfLEk1PJhrRrY6",
+   "createdAt": 1796449402140,
+   "candles": 44,
+   "result": "Anstieg nur 142 %, Absturz nur 39 %"
+  },
+  {
+   "symbol": "NO",
+   "mint": "9H8bgxMtViVhNzWorAUSgfTfK11QkFKyL342m1hR71oQ",
+   "createdAt": 1796452053923,
+   "candles": 41,
+   "result": "Absturz nur 57 %"
+  },
+  {
+   "symbol": "MARMOT",
+   "mint": "3WhYMFq859tJjuR4Up8xYccvCz69HMxGx3j7GbH4ZgB3",
+   "createdAt": 1796455121022,
+   "candles": 79,
+   "result": "Absturz nur 74 %"
+  },
+  {
+   "symbol": "JESUS",
+   "mint": "GumcmRQcPEWNBUXgxyb56jDT83yCxiQkKVxCSbS96HQQ",
+   "createdAt": 1796460864610,
+   "candles": 63,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "BRO",
+   "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+   "createdAt": 1796436983344,
+   "candles": 361,
+   "result": "Absturz nur 81 %"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 45
+}
