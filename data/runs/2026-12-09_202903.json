@@ -1,0 +1,367 @@
+{
+ "run": "2026-12-09_202903",
+ "search_rows": 100,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "decimals",
+  "deployer",
+  "dev",
+  "fees",
+  "freezeAuthority",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiders",
+  "lastUpdated",
+  "launchpad",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "socials",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump",
+   "symbol": "XDC NET",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "Ee8dYq6M7bgzPmw6eghBCyUpb8UxEyDicqXhAJVHYvq2",
+   "symbol": "GTA6 Coin",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "AbC85BnAwc8GTV1duVyCfFdN497VqSfnpa7LJb4xtMtL",
+   "symbol": "乖巧宝宝",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DLuoLSGgpGgPNRRgYbmz16s9TJYpBSGvGVKNmEAUiyEr",
+   "symbol": "titsbuttas",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DRCmy1Voc1nD5UwRMR1j7vi3sXFeyY1Az9UYrz5pPARH",
+   "symbol": "EGOD黑鬼",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "6jVYVucj1sN8uf94PpBF4qVjUiQUdwikjsprKAirHQZu",
+   "symbol": "titsbutta",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "GsigKsELPPgXXMqoL64126zZNp2pcnNzyRxTaEsKwMzY",
+   "symbol": "巴菲特",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4j4C5doTMxB7UyvbzVztEtmUgyACDZuAjpZi8P3UWiTR",
+   "symbol": "梁杰财",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4xaQ37FoYKRZbrFSB9tqqfE1eG2PgaoyKm3PPMYSJtZu",
+   "symbol": "梁杰财",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "3BaZnoZFT6kzzrj34LcpLjEYMhy2PoBGV5Hvbp9cVR2Q",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "56ovhjJHV9iAk3Y2oY2uNW7y7ab1JNiCxA4LjR5S3Y3N",
+   "symbol": "巴菲特",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "MUMH96gBdKrk32VytVmmAA9RhwjRweWwhetss8FCDod",
+   "symbol": "英伟达",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "GKZJCRfciiPgPEHSkmKmFMosT4NqBKhU4xMsQ9CySU1K",
+   "symbol": "Ho-Pe",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "Dkseskq1N59MyVdLBQwGPfTw1QmeHAta4pVWoBT4cYtn",
+   "symbol": "刘亦菲",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2SoKSKeWRauFeoEzVARxGcP6diqDAVoYCTR2CG6gvgir",
+   "symbol": " Liang ",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "Fb6G9dbwnmSZP8ceDKDz5vw8Fr7MwUDTGugC3i3mvfLf",
+   "symbol": " Liang ",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "HvyGqGAmYczBB8RKJnHLck5rVcbqQiUUBH2tDWKZC3nS",
+   "symbol": "NEX Ai",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "H2bsUTkZttBoX3peLMEVaTu8A7U8n1GcLeeKZjYbaTA3",
+   "symbol": "Xmas Cat",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "Y1U9fPNa6XQmaP9jE5LFgaacrHy5g7p96JQik1VdHTh",
+   "symbol": "NEX Ai",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "HzSopMVzqXTqPh48RDEsdZaM7iN7isxEJ54VpFRycBCW",
+   "symbol": "🐸青蛙王子",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "EVGLEW9P39BMrxVwhbyN44e4JTWeGWy3gbhggWsokevz",
+   "symbol": "🐸青蛙王子",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "5stdeW4n2yYnTvY6RtCp3FSMjyUwU97KWC82vNJdFi5b",
+   "symbol": "Christmas ",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DAEDSp1F5nfc4s2Xdwhj6Xpyoy1KS98hf9nBVa6DDLzY",
+   "symbol": "🐸青蛙王子",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "HFpocJ2CGXMY41AcnCQRyRowE5G1227Whx2XC8iLDB5g",
+   "symbol": "Xmas Cat",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "GHvKVenbfS9n7hV9GVKmAAZ3sMXU4Yad4Kra5eaSXWFS",
+   "symbol": "梁杰财",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "TWO",
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "createdAt": 1796817557550,
+   "candles": 361,
+   "result": "Absturz nur 76 %, Absturz dauerte 190 min"
+  },
+  {
+   "symbol": "RUMORS",
+   "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+   "createdAt": 1796766252618,
+   "candles": 361,
+   "result": "Absturz nur 59 %"
+  },
+  {
+   "symbol": "LDR",
+   "mint": "J2oP4pLGxhYA12MEJ3To7SZnqJewJsapY9sqmVkCdsoq",
+   "createdAt": 1796829429993,
+   "candles": 147,
+   "result": "Absturz nur 26 %"
+  },
+  {
+   "symbol": "JESUS",
+   "mint": "EMVjQG5jWz5ffD6znWoMw8FdD3EwKPskajnZFP8KWErR",
+   "createdAt": 1796835046254,
+   "candles": 126,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "GTAVI",
+   "mint": "8Uu1LhozfC8xZTbxD7Hkmjx3XBcVvZDtTtD13aMF2HAi",
+   "createdAt": 1796828532581,
+   "candles": 69,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "LDR",
+   "mint": "3MRZeMCbgjyZgoJCvMjQE8uwUuW3ANCqQLouZBc9imoz",
+   "createdAt": 1796810198581,
+   "candles": 126,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "LDR",
+   "mint": "4DggvkWQ7eQgzY7rF8htwQctwHvRpLjDgUUAmxHCeKDu",
+   "createdAt": 1796817804087,
+   "candles": 131,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "GTAVI",
+   "mint": "A3Jrj23xpJfXm2PTS5XuLgbEuNfUjxEUWjMUWv9Q5ao2",
+   "createdAt": 1796824275679,
+   "candles": 71,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "STONK",
+   "mint": "DntehE6RAVT5zeYqVRcRd91v18TYbwQX5inYqxAf8BbJ",
+   "createdAt": 1796822717809,
+   "candles": 211,
+   "result": "verworfen: Bot-Farm: Ersteller-Wallet startete 55 Coins in 48 h",
+   "score": 4.51
+  },
+  {
+   "symbol": "GTAVI",
+   "mint": "ELVg8Tkk7mqpks8Kycn5KovAfyUBNAFCF78yRMFgPxAq",
+   "createdAt": 1796834686447,
+   "candles": 92,
+   "result": "Absturz nur 1 %"
+  },
+  {
+   "symbol": "TWO",
+   "mint": "D5qBVtXv31eFUp7MBjSBnEp1EotuZJbwbDskyK6gXR5y",
+   "createdAt": 1796832966508,
+   "candles": 114,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "BLISS",
+   "mint": "cLNScEBME6gCQCK1bLFCLqtDyXFYVEWSdNG6XYLnFhy",
+   "createdAt": 1796834516800,
+   "candles": 22,
+   "result": "Anstieg nur 108 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "PQC",
+   "mint": "2PveqpTpBADKqbXmL3n451qTfLL1scbP8ESUyncShnLw",
+   "createdAt": 1796827670210,
+   "candles": 68,
+   "result": "Absturz nur 19 %"
+  },
+  {
+   "symbol": "NEURALESE",
+   "mint": "GKQngJXxYvtWpMxgTYQLWpoEnUt4Eh8Jyg2c6KuCNxYR",
+   "createdAt": 1796828875423,
+   "candles": 52,
+   "result": "Absturz nur 20 %"
+  },
+  {
+   "symbol": "CLAWDE",
+   "mint": "2eiCid9oxF96K5Q6YU8GNfmrKj96q66hnrpBV9MM8Scj",
+   "createdAt": 1796822888231,
+   "candles": 72,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "CLAWDE",
+   "mint": "D4jFSV7CNQstxXghXTMoLfz4yKj5j86EVaG32yEqbTJc",
+   "createdAt": 1796831570610,
+   "candles": 79,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "CLAWDE",
+   "mint": "3fe2KeAKMZ7nmjZ3ainf4KnDq7WKtaMsFdvJCbpXxtwn",
+   "createdAt": 1796827719684,
+   "candles": 61,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "NEURALESE",
+   "mint": "8doDW9JuG7Kh1jbu18sxhry4JGiZsxKajeUKgmVquPiQ",
+   "createdAt": 1796817140073,
+   "candles": 32,
+   "result": "Absturz nur 5 %"
+  },
+  {
+   "symbol": "JOSE",
+   "mint": "3XjshBwqiXLdEEGZMCc8zrZhkaTRC93p4dAjeZCNLMA6",
+   "createdAt": 1796812557557,
+   "candles": 74,
+   "result": "Absturz nur 25 %"
+  },
+  {
+   "symbol": "PATCHUP",
+   "mint": "H5Gxo8MhjaS84BYUoch78oSVQeEg9eBDoFBtjuYb7m9Z",
+   "createdAt": 1796837143871,
+   "candles": 41,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "QRL",
+   "mint": "39V23VShANTyh2A2TZsDPS6P29SBjpDgCy2d7AGQ5RfY",
+   "createdAt": 1796822688927,
+   "candles": 97,
+   "result": "verworfen: Bot-Farm: Ersteller-Wallet startete 17 Coins in 48 h",
+   "score": 15.719
+  },
+  {
+   "symbol": "ETCHY",
+   "mint": "UU4BosrvJuC2X9RW5jxPjgLTvxMtsyERki16muWpPJW",
+   "createdAt": 1796826091544,
+   "candles": 82,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "SPACECAT",
+   "mint": "GzgAHpLbWrGxVW92qttbRP95o6ppxDsfwti3MtC3rxg4",
+   "createdAt": 1796835431688,
+   "candles": 73,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FED",
+   "mint": "GectAwpNiBhq6csPskwLjtp2XgeMvsX6MFadbZqkLsbo",
+   "createdAt": 1796833276680,
+   "candles": 48,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "OWL",
+   "mint": "24C4y5qGn3NQPgv4W5XHTgEcz3qdSKESqDaDZW6y2ZvH",
+   "createdAt": 1796836425690,
+   "candles": 56,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 64
+}
