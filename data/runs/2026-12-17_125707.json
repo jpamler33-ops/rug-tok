@@ -1,0 +1,291 @@
+{
+ "run": "2026-12-17_125707",
+ "search_rows": 82,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "graduatedAt",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "migrationSeconds",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "5TcT8NhxE8ximTN1UuXH1w1ZvG6r1MvbqvNDZ4gpump",
+   "symbol": "PΞPΞ",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "7eSWXSw6Re9tFsBUJ3tK3vniy9gDcsmbzgTfxA8zVsQQ",
+   "symbol": "IU Jieun",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2jURhibr7gpPYKKx2Dijh2QAssFfUUdh6tR5v4Jtaivu",
+   "symbol": "$AURA",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "GfFYxmYGz1KKttkqXbxfuY69HepcNSMbsQWfDou7aKfc",
+   "symbol": "TryNoah.ai",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "5kevDo9e1jVR2w6xAtEqX6MuUvevrPEjhtwxo68F8CCR",
+   "symbol": "COVID-19😷",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "13Kj7UkoqN4Fu4QUGTcykC2NDDgKGBjKkMTi4Kq9qN6H",
+   "symbol": "蚁巢",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "B5uHk1HXTBnw7QceNrfMWYsusXGvh9nJrDgMLToZwxHt",
+   "symbol": "COVID-19😷",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "4uYZmLyZyoJ6GH7mWAXBQdCo7DkT9JfEr8gUqWMsdPPj",
+   "symbol": "TryNoah.ai",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "9yQLe1fA9dtEvHugcWX73BvuKWuG7vDkm1HCnXvPGT2i",
+   "symbol": "子羽和星运",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "MCU",
+   "mint": "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
+   "createdAt": 1797498303943,
+   "candles": 175,
+   "result": "Anstieg nur 8 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "BROK",
+   "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+   "createdAt": 1797403869836,
+   "candles": 362,
+   "result": "Anstieg nur 20 %, Absturz nur 79 %"
+  },
+  {
+   "symbol": "MCU",
+   "mint": "HjMDUdqxUZV25HTKNRQJGwBCyDZwUPnWt35fvpFmpump",
+   "createdAt": 1797487525118,
+   "candles": 354,
+   "result": "Anstieg nur 11 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "ACHI",
+   "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+   "createdAt": 1797393013368,
+   "candles": 362,
+   "result": "Absturz nur 39 %"
+  },
+  {
+   "symbol": "ON1",
+   "mint": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
+   "createdAt": 1797489915647,
+   "candles": 304,
+   "result": "Absturz nur 7 %"
+  },
+  {
+   "symbol": "TOYS",
+   "mint": "AHQVPkKLorBJk8uCBN8yLsQTB693aL8bT7BwxzMLAEbY",
+   "createdAt": 1797491529895,
+   "candles": 50,
+   "result": "Absturz nur 0 %"
+  },
+  {
+   "symbol": "POICHONK",
+   "mint": "75B2gTH9ixZ3VVrF39P4uvw4wDpzejfptg8nrUmYkxZ7",
+   "createdAt": 1797483408126,
+   "candles": 86,
+   "result": "Absturz nur 86 %"
+  },
+  {
+   "symbol": "POICHONK",
+   "mint": "94N1c5rdTtXJ9utbrb6ASSsKSXLrnvQnS8hoGn2ohsSV",
+   "createdAt": 1797495893368,
+   "candles": 93,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "ORDILINK",
+   "mint": "3LV2icR7sFhLZDKQZRDKPWPBrbpsPFNf8m3FmhkqJFuX",
+   "createdAt": 1797483506995,
+   "candles": 65,
+   "result": "Absturz nur 7 %"
+  },
+  {
+   "symbol": "MATRIOSHKA",
+   "mint": "EbyRgcm9FTqks522LqVtz39Va14rj8MrmCJTteGDiVwz",
+   "createdAt": 1797485405374,
+   "candles": 101,
+   "result": "Absturz nur 2 %"
+  },
+  {
+   "symbol": "DMR",
+   "mint": "EMJJZBJGG9fafbTBHMfoPevEjgVdzwySHFXRXDr44Hhw",
+   "createdAt": 1797490215890,
+   "candles": 72,
+   "result": "Absturz nur 2 %"
+  },
+  {
+   "symbol": "MIMI",
+   "mint": "dURBgZv75F7qXyhXmeTnWuUcgpaPZxwtnKBUzSijmTU",
+   "createdAt": 1797488597274,
+   "candles": 46,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "DMR",
+   "mint": "8m2Z4qiUNk5tBHWPNaurUVFgKShQkGSr2fhuqWaUVr9c",
+   "createdAt": 1797485409037,
+   "candles": 68,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "WEE",
+   "mint": "bkhGKRYKJqE6v8buXYbPM9oHPRQzqaR5fjkGX8cYYFM",
+   "createdAt": 1797493944200,
+   "candles": 24,
+   "result": "Absturz nur 33 %"
+  },
+  {
+   "symbol": "ORDILINK",
+   "mint": "CpuMWNG3QW752sXjLv92YP2jH46bRJ3YXrSdofTu86Z4",
+   "createdAt": 1797487396197,
+   "candles": 42,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "DMR",
+   "mint": "5Vf2H7Yc3tDhLZKhevftED2hFZhKVr6UmHynttLaoBZv",
+   "createdAt": 1797495997986,
+   "candles": 136,
+   "result": "Absturz nur 41 %"
+  },
+  {
+   "symbol": "POICHONK",
+   "mint": "6XS94YVUDgVuhzrd2weaKHCR3fRTvwozoEnDcKSQnFWz",
+   "createdAt": 1797489040692,
+   "candles": 115,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "MIMI",
+   "mint": "5hmEiez5Vo7isgtmaHFdASHoEKrwqGXFXCFNPkp1bNmX",
+   "createdAt": 1797491464028,
+   "candles": 74,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "TOYS",
+   "mint": "CaWexdWJvZzKp3sRpvyjk1EqcCm1LSmFbbvLcSupz891",
+   "createdAt": 1797498075096,
+   "candles": 101,
+   "result": "Absturz nur 41 %"
+  },
+  {
+   "symbol": "BROK",
+   "mint": "EdLe71LLZ3ARdPUu4Be3xdws7P8eCKTMQwevjRj6hGWV",
+   "createdAt": 1797495714687,
+   "candles": 21,
+   "result": "Absturz nur 44 %"
+  },
+  {
+   "symbol": "SPCX",
+   "mint": "HdFScVjJD25npA6gMXfNeNazDzAtCp7dHL2mAJ72kZik",
+   "createdAt": 1797493285993,
+   "candles": 40,
+   "result": "Absturz nur 1 %"
+  },
+  {
+   "symbol": "MEME",
+   "mint": "51JYChUafsF4RCSpxjqK1a399yFc9C31L1DatP7wdRb4",
+   "createdAt": 1797501134412,
+   "candles": 68,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "XMAS",
+   "mint": "55xcFYbwb1onzgqcitYC2PW29wwLAFiUGwxNSYUEUpJM",
+   "createdAt": 1797488523250,
+   "candles": 29,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "TA",
+   "mint": "83ZBgtAQkYZK3bQEDxLVBhiBoqYiFstyfa5sxSQGuedd",
+   "createdAt": 1797473984025,
+   "candles": 55,
+   "result": "Anstieg nur 106 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FREEDOM",
+   "mint": "FUHMkBxKEGt6NXnC3jfTPRzt8MfFxxnCDRGzxuhBJ3hd",
+   "createdAt": 1797478851322,
+   "candles": 70,
+   "result": "Anstieg nur 149 %, Absturz nur 9 %"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 26
+}
