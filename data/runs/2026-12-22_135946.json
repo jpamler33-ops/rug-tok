@@ -1,0 +1,321 @@
+{
+ "run": "2026-12-22_135946",
+ "search_rows": 84,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "launchpad",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "socials",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "HW7sf3RtbwsWoCX94NUyn92LBqnn9WbqRDGbMfWupump",
+   "symbol": "J*B",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "F6i17zLXoM4h97g6jiRGr47qCj1kV98BKyiFsY5efAE9",
+   "symbol": "圣诞蛙🐸",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "B11oUUTZiY6sDyApnkPoyJyrXH1N3GzMn6AXbeVRjEgN",
+   "symbol": "솔라나",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "gMEZRMXCkXDcjftrNK4dk9N8mARuMTzp1bJHwsfeE1Y",
+   "symbol": "善绵绵",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2ucHfSFsHCixvB9Tom3gCorr9K4gsg7494EyBM2njmjt",
+   "symbol": "X-Grok",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "6ybxi3SD9LTdZ79HdgzCi9ha4ykZXnKXahBPj6qW5x62",
+   "symbol": "X-Grok",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "E4fFmpu6tYeniv6PgV1xjQ3X2vhoVNR2SqVp3pyLGnrq",
+   "symbol": "善绵绵",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "b7SvshKmuNY83NLJuHREM5qLiCw5teXep8BjjyeTu6S",
+   "symbol": "同行者",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "8eTV3UdUPJo25DUHSzdY1PykcvGrxf5ceR8KVdkq2MR9",
+   "symbol": "币安未来",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+   "symbol": "RYOSHI ",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "HScxxanx1rwuWJkj7KJmMrp94KktYf1NHSSGnhbgLjCW",
+   "symbol": "総",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2kHpeSYGKPtnEwL2ZeNGN4ReM8RmG6yHtEFe5yWQZfMj",
+   "symbol": "うみ",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "74bzZ6JjF6Rg2XvQY1By3VwQ66hUyr3uz2h2YDxe1TDJ",
+   "symbol": "Xmas Perry",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "B4onpo5LsWnuqLSGSp3EcBXw25tLzK9VLUH24EBZEN8u",
+   "symbol": "XMAS TOM",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "7AJTLPRG5uWAeVQgq2Y9Gcj3amb5EFSFR5i5vW1Y61sr",
+   "symbol": "Xmas Perry",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "HERD",
+   "mint": "GC6dS7jM55cD4sPoYJ6y5p6mWWaoKJ8nZfWm3ohykGN",
+   "createdAt": 1797889717172,
+   "candles": 331,
+   "result": "Absturz nur 27 %"
+  },
+  {
+   "symbol": "PENGUIN",
+   "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+   "createdAt": 1797840373405,
+   "candles": 133,
+   "result": "Anstieg nur 1 %, Absturz nur 6 %, Absturz dauerte 322 min"
+  },
+  {
+   "symbol": "PUNCH",
+   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "createdAt": 1797908915478,
+   "candles": 232,
+   "result": "Anstieg nur 0 %, Absturz nur 9 %, Absturz dauerte 296 min"
+  },
+  {
+   "symbol": "GTA6",
+   "mint": "9BkoGk6a1mnMvfToJ7eZobPJMZ87Cn27qB7eKfrmUnJn",
+   "createdAt": 1797830040459,
+   "candles": 7,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "AGENC",
+   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "createdAt": 1797840227352,
+   "candles": 361,
+   "result": "Anstieg nur 0 %, Absturz nur 6 %, Absturz dauerte 257 min"
+  },
+  {
+   "symbol": "SOLC",
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "createdAt": 1797874683463,
+   "candles": 362,
+   "result": "Absturz nur 60 %"
+  },
+  {
+   "symbol": "PILLY",
+   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "createdAt": 1797896670858,
+   "candles": 361,
+   "result": "Absturz nur 36 %"
+  },
+  {
+   "symbol": "USFF",
+   "mint": "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
+   "createdAt": 1797848841069,
+   "candles": 362,
+   "result": "Anstieg nur 43 %, Absturz nur 0 %, Hoch nach 360 min, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "P27",
+   "mint": "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump",
+   "createdAt": 1797891632977,
+   "candles": 362,
+   "result": "Anstieg nur 25 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "P27",
+   "mint": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
+   "createdAt": 1797885505035,
+   "candles": 362,
+   "result": "Anstieg nur 23 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "USFF",
+   "mint": "14HmzsV2x8CZxFa9UBYhzAWhKV36xjQCB5VyRVuJpump",
+   "createdAt": 1797820361716,
+   "candles": 358,
+   "result": "Anstieg nur 6 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "RYOSHI",
+   "mint": "75byZ7kG6GnyhNQPN4ARFmcFgtB8fzQLqvbxL762pya4",
+   "createdAt": 1797930078927,
+   "candles": 30,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "PILLY",
+   "mint": "D9AbRKCWiwEduJXfBhsjDUqxypSqDkk5yFyWz6J87fnN",
+   "createdAt": 1797936772229,
+   "candles": 63,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "PILLY",
+   "mint": "GrLTWJPjqs1aMpSoDoiPtjo6xTfBq2oBzRPpPR51kbiq",
+   "createdAt": 1797934426844,
+   "candles": 45,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "RYOSHI",
+   "mint": "HyA8cimgtKAsiiFbYSaKQ3LeKMeLLwU5sUXuDppPpump",
+   "createdAt": 1797932059887,
+   "candles": 57,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "TWO",
+   "mint": "CJGSwJPpEuxDJHx4tJJGvzn5kNSpy6rystYLRigGpump",
+   "createdAt": 1797914951510,
+   "candles": 46,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "PILLY",
+   "mint": "FKYCGcpyPGDjzaxhRs2wY32Wh1o5yzmZ9vhfqUyfSeoh",
+   "createdAt": 1797934266452,
+   "candles": 42,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "SOLC",
+   "mint": "3iaarrANGw9ySEQ6aRkXhisgZcbDB63gzAZA62fBpump",
+   "createdAt": 1797923516848,
+   "candles": 99,
+   "result": "Absturz nur 1 %"
+  },
+  {
+   "symbol": "SKYNET",
+   "mint": "DidJbt4QSAF9HasiFHJU44yRjBkTosaA43L2V6sy3NqX",
+   "createdAt": 1797933223776,
+   "candles": 28,
+   "result": "Anstieg nur 119 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "TINFOIL",
+   "mint": "hV5XDr8ocWCzEFiVXxAmJiER6ShYmq1sbdqTZsxpEZs",
+   "createdAt": 1797935240924,
+   "candles": 47,
+   "result": "Anstieg nur 66 %, Absturz nur 89 %"
+  },
+  {
+   "symbol": "PILLY",
+   "mint": "6rKJ26vRG77DH6n791HhnMxNXVzpnXXZgebzfCoFvob9",
+   "createdAt": 1797931583227,
+   "candles": 41,
+   "result": "Anstieg nur 129 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "SPILLY",
+   "mint": "EHg7xmvdvDTNcV1oMYGL83zRsdR8jUELuyd7zp1wWh1h",
+   "createdAt": 1797933074123,
+   "candles": 56,
+   "result": "Absturz nur 5 %"
+  },
+  {
+   "symbol": "REDPROG",
+   "mint": "5SMf6q7AWGZnf5cGAyFTx7RgPmRxy6XTijtyem9P5tvt",
+   "createdAt": 1797936134764,
+   "candles": 46,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "SPILLY",
+   "mint": "4BnDkpjppfLgftZk2ZZCGaz3KqGFDxqN56x3iMSHWdes",
+   "createdAt": 1797929523669,
+   "candles": 59,
+   "result": "Absturz nur 0 %"
+  },
+  {
+   "symbol": "JENSEN",
+   "mint": "8UPSjnog8ewjNq3RjGGuJrGP8zrmxEqhvfFy6uhd6bpJ",
+   "createdAt": 1797936568974,
+   "candles": 69,
+   "result": "Anstieg nur 77 %, Absturz nur 7 %"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 26
+}
