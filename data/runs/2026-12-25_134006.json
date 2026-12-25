@@ -1,0 +1,265 @@
+{
+ "run": "2026-12-25_134006",
+ "search_rows": 53,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "socials",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "FE5LMrbTqsULrUg1VRzpj1DRoVjZDfvj6qpVV4JAuGP",
+   "symbol": "Santa Musk",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "13hACS6n9m78QAxWroK35x5q3EcdJcvCZ7jrTee4eMdv",
+   "symbol": "Santa Musk",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "2qYhByCZYwriBkdYBhkBuFppqDZsyJ6ia9EXyuSs695c",
+   "symbol": "Grapeify",
+   "reason": "symbol/mint/used"
+  },
+  {
+   "mint": "5wPqbWgfe7gjGpJDE3fNp2efSCHMWzPuqzkhNLreSWox",
+   "symbol": "Grapeify",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "createdAt": 1798073542841,
+   "candles": 361,
+   "result": "Anstieg nur 10 %, Absturz nur 13 %"
+  },
+  {
+   "symbol": "USFF",
+   "mint": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
+   "createdAt": 1798151720560,
+   "candles": 362,
+   "result": "Anstieg nur 20 %, Absturz nur 0 %, Hoch nach 360 min, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
+   "createdAt": 1798151678847,
+   "candles": 362,
+   "result": "Anstieg nur 12 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
+   "createdAt": 1798167170901,
+   "candles": 361,
+   "result": "Anstieg nur 75 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "P27",
+   "mint": "2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump",
+   "createdAt": 1798151768894,
+   "candles": 362,
+   "result": "Anstieg nur 13 %, Absturz nur 0 %, Hoch nach 360 min, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "P27",
+   "mint": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
+   "createdAt": 1798185967652,
+   "candles": 198,
+   "result": "Anstieg nur 8 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "JELLYT",
+   "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "createdAt": 1798166319153,
+   "candles": 361,
+   "result": "Absturz nur 17 %"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "9gHXYPAM1scMRGHVGHhGS7YkCcTbVxkY1bvgU4H4pump",
+   "createdAt": 1798191892720,
+   "candles": 177,
+   "result": "Anstieg nur 1 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "2099",
+   "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "createdAt": 1798168656413,
+   "candles": 361,
+   "result": "Absturz nur 70 %"
+  },
+  {
+   "symbol": "JUST",
+   "mint": "E3Tc1oPDRA12xPDZSExhW9Mv883ViPy8t5EvAasUNTfq",
+   "createdAt": 1798188643880,
+   "candles": 29,
+   "result": "Absturz nur 25 %"
+  },
+  {
+   "symbol": "HELP",
+   "mint": "JDBxK3ZwjMR4RBxYBAHFhnTLgQ2tJ7XXEcUVFUfpXWrF",
+   "createdAt": 1798187917519,
+   "candles": 10,
+   "result": "Anstieg nur 53 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FROM",
+   "mint": "2FmKoAKtg5yDDcnNhzmDPCHdYZraMf3bqxQMKjAtRpWQ",
+   "createdAt": 1798191356274,
+   "candles": 15,
+   "result": "Anstieg nur 141 %, Absturz nur 11 %"
+  },
+  {
+   "symbol": "HELP",
+   "mint": "AkTjVwvW9xs86hPnRw7Hkgxzi9MnBKsWUoQFCwxujamq",
+   "createdAt": 1798186239855,
+   "candles": 15,
+   "result": "Anstieg nur 84 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "JAPAN",
+   "mint": "zHpNtMdSnaPpx6af4cCJmccZRBTf274TG2p7iTfPe2e",
+   "createdAt": 1798190706325,
+   "candles": 30,
+   "result": "Anstieg nur 75 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "STAMP",
+   "mint": "7aXWBSAZUy995Z9fosYjzNyKBuxSuQaMhJ5noSgsgqaZ",
+   "createdAt": 1798192843391,
+   "candles": 14,
+   "result": "Anstieg nur 55 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "RUSSIA",
+   "mint": "AidhFWWCmWuxYPc2GKv3LxEyRix9GwGAqnz2wWQxRyYd",
+   "createdAt": 1798187226476,
+   "candles": 20,
+   "result": "Anstieg nur 69 %, Absturz nur 14 %"
+  },
+  {
+   "symbol": "MOOTOO",
+   "mint": "7VndJXAQFfov2aK4EQHCAZbB3g4zPszXLQz7ayfKWYmc",
+   "createdAt": 1798194124135,
+   "candles": 39,
+   "result": "Absturz nur 46 %"
+  },
+  {
+   "symbol": "USOV",
+   "mint": "5wNabCG9yrVGgkFKqwaHN5eYduM1SBh7J4yWvwFPPDTK",
+   "createdAt": 1798194361172,
+   "candles": 117,
+   "result": "Anstieg nur 149 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump",
+   "createdAt": 1798150262233,
+   "candles": 361,
+   "result": "Anstieg nur 5 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "ANTHROPIC",
+   "mint": "97Rc3EnJDuHpwf4QYzMDCAKcZNV97QHA8DMTEMqM5YnR",
+   "createdAt": 1798163866147,
+   "candles": 32,
+   "result": "Absturz nur 0 %"
+  },
+  {
+   "symbol": "JELLYT",
+   "mint": "9vrY259aUyuxnHz6jtRacZsRw1ZuqZbQyXKciEQGr5Rq",
+   "createdAt": 1798179526374,
+   "candles": 75,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "IQRAM",
+   "mint": "Gaj1uxYYrPvEMq6HLmPMoHeTogVhWkRGBfFRVdL1S4y9",
+   "createdAt": 1798192517860,
+   "candles": 120,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "NEURONBALL",
+   "mint": "E29XmpHLA2UF7kvDcF6pXoBQ2XepsBNDoVD9Wxr4pump",
+   "createdAt": 1798178243740,
+   "candles": 99,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "JELLYT",
+   "mint": "CQafpbHvxBT4JsDrQARDKVpctJXXR9EftGdk8wGoyNa6",
+   "createdAt": 1798184060598,
+   "candles": 29,
+   "result": "Absturz nur 54 %"
+  },
+  {
+   "symbol": "2027",
+   "mint": "FoMyJ1Y3Mk36ihqPppsGKoY3887qS4kmoGX8UStZEVuz",
+   "createdAt": 1798184262962,
+   "candles": 87,
+   "result": "Absturz nur 0 %, Absturz dauerte 0 min"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 26
+}
