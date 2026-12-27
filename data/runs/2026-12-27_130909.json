@@ -1,0 +1,119 @@
+{
+ "run": "2026-12-27_130909",
+ "search_rows": 7,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "graduatedAt",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "migrationSeconds",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [],
+ "candidates": [
+  {
+   "symbol": "USFF",
+   "mint": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
+   "createdAt": 1798362672165,
+   "candles": 181,
+   "result": "Anstieg nur 8 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
+   "createdAt": 1798350198475,
+   "candles": 362,
+   "result": "Anstieg nur 10 %, Absturz nur 0 %, Hoch nach 360 min, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "GLITCH",
+   "mint": "37NRsfdJAdTNm9A1LxsiwxbGXHK6yP3wkbdmDRifpump",
+   "createdAt": 1798327692745,
+   "candles": 337,
+   "result": "Anstieg nur 75 %, Absturz dauerte 313 min"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "8QWWcQaopyShNvpMYTppFgkD4VPkxu4U8EiobPUApump",
+   "createdAt": 1798361509684,
+   "candles": 200,
+   "result": "Anstieg nur 8 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "TAPP",
+   "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+   "createdAt": 1798220610605,
+   "candles": 362,
+   "result": "Anstieg nur 135 %, Absturz nur 54 %"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
+   "createdAt": 1798352265413,
+   "candles": 355,
+   "result": "Anstieg nur 12 %, Absturz nur 29 %"
+  },
+  {
+   "symbol": "UGR",
+   "mint": "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump",
+   "createdAt": 1798293658921,
+   "candles": 361,
+   "result": "Anstieg nur 28 %, Absturz nur 9 %"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 8
+}
