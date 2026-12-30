@@ -1,0 +1,117 @@
+{
+ "run": "2026-12-30_141209",
+ "search_rows": 7,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [],
+ "candidates": [
+  {
+   "symbol": "MAXIMUS",
+   "mint": "FNtMnG5JKoNPZgPCaSTGoaFTF3Wv9eVDWGK6irznMFxQ",
+   "createdAt": 1798553055481,
+   "candles": 313,
+   "result": "Absturz nur 0 %"
+  },
+  {
+   "symbol": "100K",
+   "mint": "3XH7x7aWajF8pLXkczbwRRGpg9dr89HCs8rtN1bkQmKK",
+   "createdAt": 1798540959332,
+   "candles": 139,
+   "result": "Absturz nur 9 %"
+  },
+  {
+   "symbol": "SIR",
+   "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+   "createdAt": 1798590491439,
+   "candles": 353,
+   "result": "Anstieg nur 71 %"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "37us3o8MCt1wSdd3ivpgg18F9g3ZGHyPShWQztNUpump",
+   "createdAt": 1798612723360,
+   "candles": 354,
+   "result": "Anstieg nur 8 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "UGR",
+   "mint": "gwcF9YUA8MUvAko2kP3wUp86emisNjgAkYGquwapump",
+   "createdAt": 1798605262983,
+   "candles": 361,
+   "result": "Anstieg nur 25 %, Absturz nur 1 %"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "bBZA9biDaEKRRT75bLfCWdyWcb1zd6K8AkfcXRQpump",
+   "createdAt": 1798599317450,
+   "candles": 362,
+   "result": "Anstieg nur 31 %, Absturz nur 0 %"
+  },
+  {
+   "symbol": "P27",
+   "mint": "CcLFjetseamu6YNRBgSwPAjeZuvnDXXwfbiURXVepump",
+   "createdAt": 1798628378381,
+   "candles": 136,
+   "result": "Anstieg nur 7 %, Absturz nur 0 %, Absturz dauerte 0 min"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 8
+}
