@@ -1,0 +1,133 @@
+{
+ "run": "2026-12-31_143051",
+ "search_rows": 9,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "launchpad",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "socials",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [],
+ "candidates": [
+  {
+   "symbol": "FAUCET",
+   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "createdAt": 1798696984798,
+   "candles": 344,
+   "result": "Absturz nur 36 %"
+  },
+  {
+   "symbol": "SAM",
+   "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+   "createdAt": 1798715657848,
+   "candles": 138,
+   "result": "Absturz nur 84 %"
+  },
+  {
+   "symbol": "VIRUS",
+   "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+   "createdAt": 1798701432243,
+   "candles": 360,
+   "result": "Absturz nur 66 %"
+  },
+  {
+   "symbol": "VIRUS",
+   "mint": "GFF3YnAKAoEAgsQQjvSrvYbqQtxFtaE2BXbeHRxepump",
+   "createdAt": 1798702406592,
+   "candles": 359,
+   "result": "Absturz nur 67 %"
+  },
+  {
+   "symbol": "GOAT",
+   "mint": "FeBG3gDpRWijuDKPpnDQAEeB9c9eJ7jAzqaxxH3vpump",
+   "createdAt": 1798714600819,
+   "candles": 156,
+   "result": "Anstieg nur 104 %, Absturz nur 86 %"
+  },
+  {
+   "symbol": "RUSH",
+   "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+   "createdAt": 1798694624908,
+   "candles": 246,
+   "result": "Anstieg nur 1 %, Absturz nur 2 %"
+  },
+  {
+   "symbol": "ZBALL",
+   "mint": "CZF2md8zxUG36MaQ59mkhBMCKL4exnJrxxsJKWoZmsF3",
+   "createdAt": 1798672311661,
+   "candles": 214,
+   "result": "Absturz nur 59 %"
+  },
+  {
+   "symbol": "P27",
+   "mint": "aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump",
+   "createdAt": 1798679565512,
+   "candles": 352,
+   "result": "Anstieg nur 25 %, Absturz nur 0 %, Hoch nach 360 min, Absturz dauerte 0 min"
+  },
+  {
+   "symbol": "P27",
+   "mint": "tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump",
+   "createdAt": 1798685912799,
+   "candles": 361,
+   "result": "Anstieg nur 18 %, Absturz nur 0 %"
+  }
+ ],
+ "status": "no_case",
+ "api_requests": 10
+}
