@@ -1,0 +1,183 @@
+{
+ "run": "2027-01-01_145905",
+ "search_rows": 16,
+ "search_top_keys": [
+  "data",
+  "hasMore",
+  "nextCursor",
+  "page",
+  "pages",
+  "status",
+  "total"
+ ],
+ "search_row_keys": [
+  "bundlers",
+  "buys",
+  "communityMessages",
+  "createdAt",
+  "creator",
+  "decimals",
+  "deployer",
+  "dev",
+  "devSoldEarlyPercentage",
+  "devSoldPercentage",
+  "fees",
+  "freezeAuthority",
+  "fresh",
+  "hasCoinCommunity",
+  "hasSocials",
+  "holders",
+  "id",
+  "image",
+  "insiderBalance",
+  "insiderCount",
+  "insiders",
+  "lastUpdated",
+  "liquidityUsd",
+  "lpBurn",
+  "market",
+  "marketCapUsd",
+  "mint",
+  "mintAuthority",
+  "name",
+  "poolAddress",
+  "priceUsd",
+  "quoteToken",
+  "riskScore",
+  "sells",
+  "snipers",
+  "socials",
+  "status",
+  "symbol",
+  "tokenDetails",
+  "top10",
+  "totalTransactions",
+  "volume",
+  "volume_12h",
+  "volume_15m",
+  "volume_1h",
+  "volume_24h",
+  "volume_30m",
+  "volume_5m",
+  "volume_6h"
+ ],
+ "skipped": [
+  {
+   "mint": "25m2xVUtaSWE7ACNrgKSRigkL61mbXwCFn7M5o3qpump",
+   "symbol": "G.O.A.T",
+   "reason": "symbol/mint/used"
+  }
+ ],
+ "candidates": [
+  {
+   "symbol": "FAUCET",
+   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "createdAt": 1798698580272,
+   "candles": 362,
+   "result": "Absturz nur 36 %"
+  },
+  {
+   "symbol": "AGENT4",
+   "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+   "createdAt": 1798775585184,
+   "candles": 361,
+   "result": "Absturz nur 84 %"
+  },
+  {
+   "symbol": "MARGARET",
+   "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+   "createdAt": 1798783818869,
+   "candles": 361,
+   "result": "Absturz nur 52 %"
+  },
+  {
+   "symbol": "FART",
+   "mint": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+   "createdAt": 1798792679640,
+   "candles": 324,
+   "result": "Absturz nur 77 %"
+  },
+  {
+   "symbol": "SYDNEY",
+   "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump",
+   "createdAt": 1798789774614,
+   "candles": 359,
+   "result": "gewählt",
+   "score": 1.806
+  },
+  {
+   "symbol": "1",
+   "mint": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump",
+   "createdAt": 1798722317935,
+   "candles": 358,
+   "result": "Absturz nur 79 %, Absturz dauerte 186 min"
+  },
+  {
+   "symbol": "ADAM",
+   "mint": "94wrpS9bMYguPRPuPZt8TmQN1YZ1avftpUvpE9m6pump",
+   "createdAt": 1798735402842,
+   "candles": 358,
+   "result": "qualifiziert",
+   "score": 1.018
+  },
+  {
+   "symbol": "SSP",
+   "mint": "Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump",
+   "createdAt": 1798802865328,
+   "candles": 154,
+   "result": "Absturz nur 60 %"
+  },
+  {
+   "symbol": "MAX",
+   "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+   "createdAt": 1798726252052,
+   "candles": 344,
+   "result": "Anstieg nur 5 %, Absturz nur 34 %"
+  },
+  {
+   "symbol": "SIRM",
+   "mint": "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump",
+   "createdAt": 1798734304382,
+   "candles": 345,
+   "result": "qualifiziert",
+   "score": 1.05
+  },
+  {
+   "symbol": "GOAT",
+   "mint": "FeBG3gDpRWijuDKPpnDQAEeB9c9eJ7jAzqaxxH3vpump",
+   "createdAt": 1798714600819,
+   "candles": 330,
+   "result": "Anstieg nur 104 %, Absturz nur 86 %"
+  },
+  {
+   "symbol": "ROKO",
+   "mint": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump",
+   "createdAt": 1798765732623,
+   "candles": 358,
+   "result": "Anstieg nur 9 %, Absturz nur 80 %"
+  },
+  {
+   "symbol": "GABL",
+   "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+   "createdAt": 1798721102272,
+   "candles": 355,
+   "result": "Anstieg nur 6 %"
+  },
+  {
+   "symbol": "AMM",
+   "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+   "createdAt": 1798753120508,
+   "candles": 211,
+   "result": "Anstieg nur 116 %"
+  },
+  {
+   "symbol": "FCR",
+   "mint": "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump",
+   "createdAt": 1798789685220,
+   "candles": 359,
+   "result": "Anstieg nur 11 %, Absturz nur 0 %"
+  }
+ ],
+ "status": "case",
+ "api_requests": 45
+}
